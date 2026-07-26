@@ -1,0 +1,10 @@
+{
+  "_comment": "List every photo filename you want in the inspiration page rotation. Files live in this same folder (assets/photos/). Just add or remove entries here — no code changes needed.",
+  "photos": [
+    "photo-01.jpg",
+    "photo-02.jpg",
+    "photo-03.jpg",
+    "photo-04.jpg",
+    "photo-05.jpg"
+  ]
+}

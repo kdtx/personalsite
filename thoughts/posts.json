@@ -1,0 +1,19 @@
+{
+  "_comment": "Blog post manifest. Add one entry per post — see README.md at the project root for the full step-by-step.",
+  "posts": [
+    {
+      "slug": "hello-world",
+      "title": "hello, world",
+      "date": "2026-07-20",
+      "excerpt": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+      "file": "content/hello-world.md"
+    },
+    {
+      "slug": "on-lorem-ipsum",
+      "title": "on lorem ipsum",
+      "date": "2026-07-10",
+      "excerpt": "Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "file": "content/on-lorem-ipsum.md"
+    }
+  ]
+}
