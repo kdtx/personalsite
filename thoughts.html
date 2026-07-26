@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>thoughts · odd/kd</title>
+<meta name="description" content="odd/kd — blog.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <div class="brand"><a href="index.html">odd/kd</a></div>
+      <nav class="site-nav">
+        <a href="index.html">index</a>
+        <a href="readme.html">readme</a>
+        <a href="inspiration.html">inspiration</a>
+        <a href="thoughts.html" aria-current="page">thoughts</a>
+      </nav>
+    </header>
+
+    <main>
+      <ul class="thoughts-list" id="thoughts-list"></ul>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/kanishkd" target="_blank" rel="noopener">in/</a>
+        <a href="https://www.instagram.com/itskanishk" target="_blank" rel="noopener">insta</a>
+        <a href="https://x.com/itskanishk" target="_blank" rel="noopener">x</a>
+      </div>
+      <p class="copyright">&copy; what's a kanishk!?</p>
+    </footer>
+  </div>
+
+  <script src="assets/js/markdown.js"></script>
+  <script>
+    window.OddKD.renderThoughtsList('thoughts-list');
+  </script>
+</body>
+</html>

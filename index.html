@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>index · odd/kd</title>
+<meta name="description" content="odd/kd — personal site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <div class="brand"><a href="index.html">odd/kd</a></div>
+      <nav class="site-nav">
+        <a href="index.html" aria-current="page">index</a>
+        <a href="readme.html">readme</a>
+        <a href="inspiration.html">inspiration</a>
+        <a href="thoughts.html">thoughts</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="home-photo">
+        <img src="assets/photos/photo-01.jpg" alt="placeholder photo" loading="eager">
+      </div>
+
+      <p class="lede">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor
+        incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
+        exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+      </p>
+
+      <div class="recent-posts">
+        <h2>recent thoughts</h2>
+        <ul class="post-list" id="recent-posts"></ul>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/kanishkd" target="_blank" rel="noopener">in/</a>
+        <a href="https://www.instagram.com/itskanishk" target="_blank" rel="noopener">insta</a>
+        <a href="https://x.com/itskanishk" target="_blank" rel="noopener">x</a>
+      </div>
+      <p class="copyright">&copy; what's a kanishk!?</p>
+    </footer>
+  </div>
+
+  <script src="assets/js/markdown.js"></script>
+  <script>
+    window.OddKD.renderRecentPosts('recent-posts', 3);
+  </script>
+</body>
+</html>
